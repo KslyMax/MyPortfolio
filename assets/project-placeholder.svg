@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-label="Project placeholder">
+  <defs>
+    <linearGradient id="p" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0071e3"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" rx="20" fill="url(#p)" />
+  <rect x="60" y="60" width="1080" height="420" rx="12" fill="rgba(255,255,255,0.08)" />
+  <rect x="80" y="500" width="360" height="120" rx="8" fill="rgba(255,255,255,0.06)" />
+  <text x="120" y="560" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" fill="#fff" font-weight="600">Project Title</text>
+</svg>

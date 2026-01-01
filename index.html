@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Benjamin Brako Gyasi – Product-focused web developer and AI & Data Engineering professional." />
+    <title>Benjamin Brako Gyasi – Product, Web & Data</title>
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Open Graph / Social -->
+    <meta property="og:title" content="Benjamin Brako Gyasi — Product, Web & Data" />
+    <meta property="og:description" content="I build data-driven web products that increase engagement and revenue. Case studies, process, and measurable results." />
+    <meta property="og:image" content="assets/avatar-placeholder.svg" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Benjamin Brako Gyasi — Product, Web & Data" />
+    <meta name="twitter:description" content="I build data-driven web products that increase engagement and revenue." />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Benjamin Brako Gyasi",
+      "jobTitle": "AI & Data Engineer / Front-end Developer",
+      "url": "",
+      "sameAs": []
+    }
+    </script>
+
+    <style>
+    /* Typewriter + scroll overrides */
+    .hero-subtitle { margin-bottom: 1.5rem; }
+    .typewriter { display:inline-block; color: var(--accent); border-right: 2px solid var(--accent); animation: blinkCursor 1s step-end infinite; }
+    @keyframes blinkCursor { 0%,49% { border-right-color: var(--accent);} 50%,100% { border-right-color: transparent;} }
+    .scroll-indicator { bottom: 1.25rem !important; }
+    .scroll-indicator svg { width: 44px; height: 44px; stroke: var(--text-primary); filter: drop-shadow(0 6px 20px rgba(0,0,0,0.45)); }
+    .scroll-indicator.strong svg { stroke-width: 2.4; }
+    </style>
+</head>
+<body>
+    <!-- Loader -->
+    <div class="loader" id="site-loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <div class="loader-text">Loading…</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="main-nav">
+        <div class="nav-container">
+            <div class="logo">Benjamin B. Gyasi</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">Toggle</button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero" id="hero" aria-label="Hero">
+            <canvas id="hero-canvas" aria-hidden="true"></canvas>
+            <div class="hero-content">
+                <div class="hero-label">AI & Data Engineering</div>
+                <div class="hero-avatar" aria-hidden="false">
+                    <img src="https://picsum.photos/seed/ben/140/140" srcset="https://picsum.photos/seed/ben/140/140 1x, https://picsum.photos/seed/ben/280/280 2x" alt="Benjamin Brako Gyasi" loading="lazy" onerror="this.onerror=null;this.src='assets/avatar-placeholder.svg'" />
+                </div>
+                <h1 class="hero-title">Benjamin Brako Gyasi</h1>
+                <p class="hero-subtitle">
+                    I design and build data‑driven web products that increase engagement and revenue.
+                </p>
+                <p class="hero-subtext" style="opacity:0.9; margin-bottom:1.75rem; font-weight:400; max-width:760px; margin-left:auto; margin-right:auto;">
+                    Product-focused front‑end, WordPress & analytics. I partner with teams to ship better experiences and measure impact.
+                </p>
+                <div class="hero-tags">
+                    <div class="tag">Web Development</div>
+                    <div class="tag">UX/UI Design</div>
+                    <div class="tag">WordPress</div>
+                    <div class="tag">Figma</div>
+                    <div class="tag">Data Engineering</div>
+                    <div class="tag">Power BI</div>
+                </div>
+                <div class="cta-buttons">
+                    <a class="btn btn-primary" href="#projects">See Case Studies</a>
+                    <a class="btn btn-secondary" href="#contact">Let's Work Together</a>
+                </div>
+                <!-- scroll indicator removed to keep landing minimal -->
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" aria-label="About">
+            <div class="section-header">
+                <div class="section-label">About</div>
+                <h2 class="section-title">Who I am</h2>
+                <p class="section-description">
+                    I design and build data‑driven web experiences with a strong focus on clarity, performance,
+                    and human‑centered design.
+                </p>
+            </div>
+            <div class="about-grid">
+                <div class="about-image" aria-hidden="true">BB</div>
+                <div class="about-content">
+                    <p>
+                        I combine hands‑on web development with product thinking—prototyping in Figma, crafting
+                        clean interfaces, and implementing scalable front‑end solutions (including WordPress/Joomla) to
+                        improve usability, conversions, and accessibility across devices.
+                    </p>
+                    <p>
+                        I’ve supported operations and content digitization projects, collaborated with cross‑functional
+                        teams, and used analytics to inform UI and information architecture improvements.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item"><strong>AI & Data</strong>Engineering (MSc)</div>
+                        <div class="highlight-item"><strong>Web</strong>Development & CMS</div>
+                        <div class="highlight-item"><strong>Design</strong>Figma & Prototyping</div>
+                        <div class="highlight-item"><strong>Analytics</strong>Power BI & Excel</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" aria-label="Skills">
+            <div class="section-header">
+                <div class="section-label">Skills</div>
+                <h2 class="section-title">Capabilities</h2>
+                <p class="section-description">A balanced mix of engineering, design, and analysis.</p>
+            </div>
+            <div class="skills-container">
+                <div class="skill-card">
+                    <div class="skill-icon">🧩</div>
+                    <h3>Web & UX</h3>
+                    <p>Responsive sites, component‑based UIs, and user‑centric flows.</p>
+                    <ul class="skill-list">
+                        <li>HTML, CSS, JavaScript</li>
+                        <li>WordPress, Joomla</li>
+                        <li>UX writing & IA improvements</li>
+                        <li>Accessibility best practices</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">📊</div>
+                    <h3>Data & Analytics</h3>
+                    <p>Data collection, cleaning, reporting, and insights for decisions.</p>
+                    <ul class="skill-list">
+                        <li>Microsoft Excel, Power BI</li>
+                        <li>SQL fundamentals</li>
+                        <li>Python for ML (basics)</li>
+                        <li>ETL concepts & dashboards</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🛠️</div>
+                    <h3>Tools & Design</h3>
+                    <p>Design prototyping and content creation to support delivery.</p>
+                    <ul class="skill-list">
+                        <li>Figma, Adobe XD</li>
+                        <li>Canva</li>
+                        <li>Git basics</li>
+                        <li>Prompt engineering & AI tools</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🌐</div>
+                    <h3>Languages</h3>
+                    <p>Multilingual communication for diverse audiences.</p>
+                    <ul class="skill-list">
+                        <li>English – C2</li>
+                        <li>Finnish – A2/B1</li>
+                        <li>Swedish – A2/B1</li>
+                        <li>Twi – Native</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" aria-label="Experience">
+            <div class="section-header">
+                <div class="section-label">Experience</div>
+                <h2 class="section-title">Professional Timeline</h2>
+                <p class="section-description">Selected roles focused on web development, UX, operations, and data.</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>E‑commerce Web Developer & Data Collection</h3>
+                        <span class="company">Glotengs Company Limited – Accra, Ghana</span>
+                        <p>
+                            Built and maintained the company’s e‑commerce site with responsive UI, optimized
+                            performance, and improved checkout flows. Integrated payments, shipping tools, and
+                            analytics; organized sales/traffic data and delivered dashboards for trends and demand.
+                            Collaborated across marketing and ops to improve SEO, product content, and stock alignment.
+                        </p>
+                        <div class="project-tags" style="margin-top:1rem">
+                            <span class="project-tag">WordPress/Joomla</span>
+                            <span class="project-tag">Checkout & Payments</span>
+                            <span class="project-tag">SEO</span>
+                            <span class="project-tag">Excel/Power BI</span>
+                        </div>
+                    </div>
+                    <div class="timeline-date">2023 – 2025</div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>IT Support & Library Assistant</h3>
+                        <span class="company">University of Ghana (LECIAD) – Accra, Ghana</span>
+                        <p>
+                            Led transition from analog records to a cloud‑based system with QR access to past
+                            questions and materials. Maintained ICT lab and infrastructure, supported staff and
+                            students, digitized resources, and ensured accurate cloud entries with Excel.
+                        </p>
+                        <div class="project-tags" style="margin-top:1rem">
+                            <span class="project-tag">Cloud Records</span>
+                            <span class="project-tag">Excel</span>
+                            <span class="project-tag">IT Support</span>
+                            <span class="project-tag">Operations</span>
+                        </div>
+                    </div>
+                    <div class="timeline-date">Aug 2024 – Sep 2025</div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>IT & Farm Systems Support</h3>
+                        <span class="company">QET Farms and Consult – Nsawam, Ghana</span>
+                        <p>
+                            Supported farm management systems, troubleshooting across hardware/software and
+                            connectivity. Improved digital record‑keeping for production data and assisted with
+                            exhibitions via on‑site digital presentations.
+                        </p>
+                        <div class="project-tags" style="margin-top:1rem">
+                            <span class="project-tag">IT Support</span>
+                            <span class="project-tag">Records</span>
+                            <span class="project-tag">Ops</span>
+                        </div>
+                    </div>
+                    <div class="timeline-date">Sep 2022 – Jan 2023</div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Freelance – Nursing Service Website</h3>
+                        <span class="company">Contract – Remote</span>
+                        <p>
+                            Delivered a responsive site with service pages, contact flows, and basic analytics;
+                            managed updates and performance for one month; improved SEO structure and loading.
+                        </p>
+                        <div class="project-tags" style="margin-top:1rem">
+                            <span class="project-tag">WordPress</span>
+                            <span class="project-tag">Responsive</span>
+                            <span class="project-tag">SEO</span>
+                        </div>
+                    </div>
+                    <div class="timeline-date">May 2024 – Jun 2024</div>
+                    <div class="timeline-dot"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" aria-label="Projects">
+            <div class="section-header">
+                <div class="section-label">Projects</div>
+                <h2 class="section-title">Selected Work</h2>
+                <p class="section-description">A few projects demonstrating engineering, UX, and data thinking.</p>
+            </div>
+            <!-- Testimonials removed to keep the landing simple and clean -->
+                <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image" aria-hidden="true">E</div>
+                    <div class="project-content">
+                        <div class="project-category">E‑commerce</div>
+                        <h3>Company Storefront</h3>
+                            <p>
+                                Product catalog, secure checkout, shipping calculators, and order tracking with
+                                improved page speed and mobile UX.
+                            </p>
+                        <div class="project-tags">
+                            <span class="project-tag">WordPress/Joomla</span>
+                            <span class="project-tag">Payments</span>
+                            <span class="project-tag">SEO</span>
+                        </div>
+                        <a class="project-link" href="case-study-sample.html">Case study</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image" aria-hidden="true">L</div>
+                    <div class="project-content">
+                        <div class="project-category">Operations</div>
+                        <h3>Library Digitization</h3>
+                            <p>
+                                Migrated analog records to a cloud database; implemented QR code access for students
+                                and streamlined intake with structured Excel forms.
+                            </p>
+                        <div class="project-tags">
+                            <span class="project-tag">Cloud</span>
+                            <span class="project-tag">Excel</span>
+                            <span class="project-tag">Automation</span>
+                        </div>
+                        <a class="project-link" href="case-study-sample.html">Overview</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image" aria-hidden="true">N</div>
+                    <div class="project-content">
+                        <div class="project-category">Client</div>
+                        <h3>Nursing Service Site</h3>
+                            <p>
+                                Responsive site with content structure, contact forms, appointment requests, and
+                                optimization for search and performance.
+                            </p>
+                        <div class="project-tags">
+                            <span class="project-tag">WordPress</span>
+                            <span class="project-tag">UX</span>
+                            <span class="project-tag">SEO</span>
+                        </div>
+                        <a class="project-link" href="case-study-sample.html">Preview</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education" aria-label="Education">
+            <div class="section-header">
+                <div class="section-label">Education</div>
+                <h2 class="section-title">Academic Path</h2>
+                <p class="section-description">Formal education and training.</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Master's in AI & Data Engineering</h3>
+                        <span class="company">University of Vaasa – Vaasa, Finland (EQF 7)</span>
+                        <p>Focus on data engineering and applied AI.</p>
+                    </div>
+                    <div class="timeline-date">Aug 2025 – Present</div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>BSc in Information Technology</h3>
+                        <span class="company">Ghana Communication Technology University – Accra, Ghana (EQF 6)</span>
+                        <p>Core IT, software, and systems fundamentals.</p>
+                    </div>
+                    <div class="timeline-date">Jan 2021 – Aug 2024</div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Forklift Training (NBA Forklift Training Institute)</h3>
+                        <span class="company">Transport Services – EQF 5</span>
+                        <p>Safety and equipment operation training.</p>
+                    </div>
+                    <div class="timeline-date">Jul 2024 – Mar 2025</div>
+                    <div class="timeline-dot"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" aria-label="Contact">
+            <div class="section-header">
+                <div class="section-label">Contact</div>
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-description">Open to roles in web development, UX, and data‑driven product work.</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info-card">
+                    <h3>Contact</h3>
+                    <div class="contact-items">
+                        <a class="contact-item" href="mailto:kofisly00@gmail.com">
+                            <div class="contact-icon">@</div>
+                            <div>
+                                <div>Email</div>
+                                <div class="contact-sub">kofisly00@gmail.com</div>
+                            </div>
+                        </a>
+                        <a class="contact-item" href="tel:+358465994280">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <div>Phone</div>
+                                <div class="contact-sub">+358 465 994 280</div>
+                            </div>
+                        </a>
+                        <a class="contact-item" href="https://wa.me/358465994280" target="_blank" rel="noopener">
+                            <div class="contact-icon">💬</div>
+                            <div>
+                                <div>WhatsApp</div>
+                                <div class="contact-sub">465994280</div>
+                            </div>
+                        </a>
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <div>Location</div>
+                                <div class="contact-sub">Vaasa, Finland</div>
+                            </div>
+                        </div>
+                        <a class="contact-item" href="#" target="_blank" rel="noopener">
+                            <div class="contact-icon">in</div>
+                            <div>
+                                <div>LinkedIn</div>
+                                <div class="contact-sub">Add link</div>
+                            </div>
+                        </a>
+                        <a class="contact-item" href="#" target="_blank" rel="noopener">
+                            <div class="contact-icon">GH</div>
+                            <div>
+                                <div>GitHub</div>
+                                <div class="contact-sub">Add link</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" action="https://formspree.io/f/your-form-id" method="POST">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input id="name" type="text" placeholder="Your name" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input id="email" name="_replyto" type="email" placeholder="you@example.com" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" placeholder="How can we work together?" required></textarea>
+                    </div>
+                    <button class="btn btn-primary" type="submit">Send</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About</h4>
+                <p>Designer & Engineer building products with data and craft.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Social</h4>
+                <div class="social-links">
+                    <a class="social-link" href="#" aria-label="LinkedIn">LI</a>
+                    <a class="social-link" href="#" aria-label="GitHub">GH</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">© Benjamin Brako Gyasi</div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
